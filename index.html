@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Engagement Invitation</title>
+<meta name="description" content="You are cordially invited to our engagement ceremony.">
+<meta name="theme-color" content="#F8DDE3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div class="bg-flowers" aria-hidden="true"><span>❀</span><span>✿</span><span>❀</span><span>✿</span></div>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Play background music" title="Play music">♪</button>
+
+<main>
+<!-- Sections 1 + 2: closed card that opens to reveal the invitation -->
+<section class="hero" aria-label="Engagement invitation">
+  <div class="card" id="card">
+    <img class="corner tl" src="assets/images/floral-corner.svg" alt="" width="200" height="200">
+    <img class="corner tr" src="assets/images/floral-corner.svg" alt="" width="200" height="200">
+    <img class="corner bl" src="assets/images/floral-corner.svg" alt="" width="200" height="200">
+    <img class="corner br" src="assets/images/floral-corner.svg" alt="" width="200" height="200">
+    <div class="content">
+      <p class="eyebrow">We cordially invite you to celebrate the engagement ceremony of</p>
+      <div class="ring">
+        <img src="assets/images/floral-wreath.svg" alt="" width="400" height="400">
+        <h1 class="names"><span class="n" data-k="groomName"></span><span class="with">with</span><span class="n" data-k="brideName"></span></h1>
+      </div>
+      <p class="date"><span data-k="engagementDate"></span></p>
+      <p class="when"><span data-k="engagementDay"></span> &middot; <span data-k="engagementTime"></span></p>
+      <p class="venue-line" data-k="venueName"></p>
+      <p class="msg">Together with our families, we request the joy of your company as we begin our journey together.</p>
+    </div>
+    <button class="btn open-btn" id="open" type="button">Open Invitation</button>
+  </div>
+  <p class="scroll-cue" aria-hidden="true">Scroll ↓</p>
+</section>
+
+<section class="sec reveal" aria-labelledby="h-count">
+  <h2 id="h-count">Counting Down</h2>
+  <div class="count" id="count" role="timer">
+    <div><b id="cd-d">--</b><span>Days</span></div><div><b id="cd-h">--</b><span>Hours</span></div>
+    <div><b id="cd-m">--</b><span>Minutes</span></div><div><b id="cd-s">--</b><span>Seconds</span></div>
+  </div>
+  <p class="note" id="cd-note"></p>
+</section>
+
+<section class="sec reveal" aria-labelledby="h-fam">
+  <h2 id="h-fam">With the Blessings of Our Families</h2>
+  <div class="divider" aria-hidden="true">❀</div>
+  <div class="family">
+    <div><h3>Groom’s Family</h3><p data-k="groomFamily"></p></div>
+    <div><h3>Bride’s Family</h3><p data-k="brideFamily"></p></div>
+  </div>
+  <p class="msg">Request the pleasure of your company and your blessings for the couple.</p>
+</section>
+
+<section class="sec reveal" aria-labelledby="h-mem">
+  <h2 id="h-mem">A Few Beautiful Moments</h2>
+  <div class="gallery" id="gallery" tabindex="0" aria-label="Photographs, swipe to see more"></div>
+</section>
+
+<section class="sec reveal" aria-labelledby="h-ven">
+  <h2 id="h-ven">Venue &amp; Celebration</h2>
+  <div class="venue">
+    <h3 data-k="venueName"></h3>
+    <p data-k="venueAddress"></p>
+    <p><span data-k="engagementDate"></span><br><span data-k="engagementTime"></span></p>
+    <a class="btn" id="map" href="#" target="_blank" rel="noopener noreferrer">View Location</a>
+  </div>
+</section>
+
+<section class="sec closing reveal" aria-labelledby="h-close">
+  <div class="divider" aria-hidden="true">❀ ✿ ❀</div>
+  <h2 id="h-close">Your presence will make our celebration even more special.</h2>
+  <p class="initials"><span id="ini-g"></span> &amp; <span id="ini-b"></span></p>
+  <p data-k="engagementDate"></p>
+</section>
+</main>
+
+<template id="cover-tpl">
+  <div class="cover">
+    <img class="corner tl" src="assets/images/floral-corner.svg" alt="" width="200" height="200">
+    <img class="corner tr" src="assets/images/floral-corner.svg" alt="" width="200" height="200">
+    <img class="corner bl" src="assets/images/floral-corner.svg" alt="" width="200" height="200">
+    <img class="corner br" src="assets/images/floral-corner.svg" alt="" width="200" height="200">
+    <div class="cover-in">
+      <p class="eyebrow">Together with our families</p>
+      <div class="ring"><img src="assets/images/floral-wreath.svg" alt="" width="400" height="400">
+        <p class="names"><span class="n" data-k="groomName"></span><span class="with">&amp;</span><span class="n" data-k="brideName"></span></p></div>
+      <p class="date" data-k="engagementDate"></p>
+      <p class="msg">You are invited to our engagement</p>
+    </div>
+  </div>
+</template>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
