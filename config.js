@@ -1,15 +1,15 @@
 // ✏️ Edit ONLY this file to personalise the invitation.
 window.INVITE = {
-  groomName: "[GROOM_NAME]",
-  brideName: "[BRIDE_NAME]",
-  engagementDate: "[ENGAGEMENT_DATE]",   // display text, e.g. "Saturday, 14 February 2027"
-  engagementDay: "[ENGAGEMENT_DAY]",
-  engagementTime: "[ENGAGEMENT_TIME]",   // display text, e.g. "11:00 AM"
-  venueName: "[VENUE_NAME]",
+  groomName: "Shivam Kukreja",
+  brideName: "Deepika Pahwa",
+  engagementDate: "12 December 2026",   // display text, e.g. "Saturday, 14 February 2027"
+  engagementDay: "Saturday",
+  engagementTime: "7pm",   // display text, e.g. "11:00 AM"
+  venueName: "Golden Bliss",
   venueAddress: "[VENUE_ADDRESS]",
   googleMapsLink: "[GOOGLE_MAPS_LINK]",  // if left as placeholder, a Maps search of venue + address is used
-  groomFamily: "[GROOM_FAMILY]",         // use \n for line breaks
-  brideFamily: "[BRIDE_FAMILY]",
+  groomFamily: "KUKREJA FAMILY",         // use \n for line breaks
+  brideFamily: "PAHWA FAMILY",
 
   // Countdown target. ISO 8601 WITH timezone offset so it is correct for every visitor,
   // e.g. India: "2027-02-14T11:00:00+05:30". Leave "" to show dashes.
